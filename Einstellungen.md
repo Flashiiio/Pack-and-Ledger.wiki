@@ -14,7 +14,7 @@ Ausnahmen für die Spielleitung, Benachrichtigungen und das Protokoll.
 | --- | --- | --- |
 | **Spielleitung ausnehmen** | Aus | Die Spielleitung darf alle Begrenzungen ignorieren. |
 | **Benachrichtigungen** | Nur wichtige | Nur wichtige: Warnungen (z. B. bei Platzmangel oder zu großer Entfernung) sowie abgelehnte und abgebrochene Handelsanfragen. Alle: zusätzlich Meldungen zum Aufheben, automatischen Verstauen, Aufräumen, zu abgeschlossenen Handelsvorgängen und neuen Protokolleinträgen. Gilt für alle Spieler und die Spielleitung. |
-| **Protokoll schreiben** | An | Speichert Aktivitäten, Charakteränderungen sowie Warnungen und Fehler im Kompendium „Pack & Ledger Logs“. Nur die Spielleitung kann es öffnen und die Einträge im Protokoll-Fenster lesen. Neue Einträge werden nur bei angemeldeter Spielleitung gespeichert. Technische Warnungen auf Spielerseite werden an sie weitergeleitet. |
+| **Protokoll schreiben** | An | Speichert Aktivitäten, Charakteränderungen sowie Warnungen und Fehler im Kompendium „Pack & Ledger – Logs“. Nur die Spielleitung kann es öffnen und die Einträge im Protokoll-Fenster lesen. Neue Einträge werden nur bei angemeldeter Spielleitung gespeichert. Technische Warnungen auf Spielerseite werden an sie weitergeleitet. |
 | **Aufbewahrungsdauer der Protokolle (Tage)** | 0 | Löscht ältere Einträge aus dem Aktivitäts- und Münz-Protokoll, sobald sich die Spielleitung anmeldet. Der Wert legt das Höchstalter in Tagen fest. 0 = alle Einträge behalten. |
 
 ## Behälter
@@ -28,6 +28,9 @@ Wie viel in Rucksäcke, Taschen und andere Behälter passt und was beim Überfü
 | **Maximale Überfüllung (%)** | 0 % | Legt fest, um wie viel Prozent die Kapazität höchstens überschritten werden darf. Diese Grenze gilt auch bei „Überfüllen mit Reißrisiko“. 0 = keine Grenze. |
 | **Reißrisiko-Faktor** | 1 × | Reißwahrscheinlichkeit in % = Überfüllung in % × Faktor. Bei Faktor 1 reißt ein um 25 % überfüllter Behälter mit 25 % Wahrscheinlichkeit, ab 100 % Überfüllung immer. |
 | **Munitionsbehälter nehmen nur ihre Munition auf** | An | Ein Köcher fasst nur Pfeile (bis zu 20), ein Armbrustbolzenkasten nur Bolzen (bis zu 20). Ehlonnas Köcher bietet gleichzeitig Platz für 60 Pfeile, Bolzen oder ähnliche Munition, 18 Wurfspeere oder ähnliche Gegenstände und 6 Langwaffen, etwa Bögen, Speere oder Kampfstäbe. Sein Inhalt zählt nicht zum Gewicht. Pfeile und Armbrustbolzen müssen in einem dieser passenden Behälter verstaut werden. Auch die zusätzlichen Munitionsbehälter des Moduls nehmen nur die jeweils vorgesehene Munition auf; ihre Verwendung ist optional. Alle Munitionsbehälter werden am Körper getragen, können nicht in anderen Behältern verstaut und nicht überfüllt werden. Daher reißen sie nicht. |
+| **Munition nach dem Kampf einsammeln** | An | Zählt die gewählten Munitionsarten im Kampf. Nach Kampfende entscheidet die Spielleitung per Chatkarte über die Rückgabe. Nur die Spielleitung sieht diese Karte. |
+| **Wie viel Munition zurückkommt** | Hälfte | Berechnet die Rückgabe je Stapel: „Hälfte“ rundet ab (7 Pfeile → 3 zurück); „Würfeln“ bestimmt die Menge per Wurf (7 Pfeile → 1W7). Die beim Kampfende gewählte Methode gilt für die gesamte Karte. |
+| **Einzusammelnde Munition** | Pfeile, Armbrustbolzen | Nur diese Munitionsarten werden gezählt und eingesammelt. |
 
 ## Plätze am Körper
 
@@ -77,6 +80,7 @@ Gegenstandshaufen auf der Karte und der Handel zwischen Charakteren.
 | **Standard-SG für Schlösser** | 15 SG | SG der Probe mit Diebeswerkzeug für Truhen, bei denen im Haufen-Fenster kein eigener SG eingetragen ist. |
 | **Handel zwischen Charakteren** | An | Fügt unter der Spielerliste die Schaltfläche „Handeln“ hinzu. Beide Seiten bieten im gemeinsamen Fenster Gegenstände und Münzen an. Sobald beide zustimmen, wird getauscht. Für NSC ohne Spieler handelt die Spielleitung. |
 | **Reichweite für Handel (Felder)** | 1 Felder | Wie weit die Tokens der Handelspartner höchstens voneinander entfernt sein dürfen. 1 = angrenzend. 0 = keine Grenze. Gilt nicht, wenn auf beiden Seiten die Spielleitung handelt. |
+| **Laden-Symbol an Händler-Tokens** | An | Zeigt ein Münzsymbol oben rechts an sichtbaren Händler-Tokens. Bei geschlossenem Laden ist es grau und durchscheinend. Bei Tokens mit geheimer Gesinnung bleibt es verborgen. |
 
 ## Münzen
 

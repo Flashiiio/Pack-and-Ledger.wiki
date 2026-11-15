@@ -14,7 +14,7 @@ Exemptions for the GM, notifications and the log.
 | --- | --- | --- |
 | **Exempt the GM** | Off | The GM may ignore all limits. |
 | **Notifications** | Important only | Important only: warnings (e.g. no room, out of range) and declined or cancelled trades All: also messages about picking up, auto-stowing, tidying, completed trades and new log entries Applies to all players and the GM. |
-| **Write the log** | On | Saves activities, character changes, warnings and errors in the "Pack & Ledger Logs" compendium. Only the GM can open it and read entries in the log window. New entries are saved only while a GM is logged in. Technical warnings from players are forwarded to the GM. |
+| **Write the log** | On | Saves activities, character changes, warnings and errors in the "Pack & Ledger – Logs" compendium. Only the GM can open it and read entries in the log window. New entries are saved only while a GM is logged in. Technical warnings from players are forwarded to the GM. |
 | **Log retention (days)** | 0 | Deletes older activity and coin log entries when the GM logs in. This value sets their maximum age in days. 0 = keep all entries. |
 
 ## Containers
@@ -28,6 +28,9 @@ How much fits into backpacks, pouches and other containers, and what happens whe
 | **Maximum overfill (%)** | 0 % | Maximum percentage by which capacity may be exceeded, including in "Overfill with tear risk" mode. 0 = no limit. |
 | **Tear risk factor** | 1 × | Tear chance in % = overfill in % × factor. With factor 1 a container overfilled by 25% tears with a 25% chance and always tears at 100% overfill or more. |
 | **Ammunition containers hold only their ammunition** | On | A quiver holds only arrows (up to 20); a crossbow bolt case holds only bolts (up to 20). A Quiver of Ehlonna can hold 60 arrows, bolts or similar ammunition, 18 javelins or similar items, and 6 long weapons such as bows, spears or quarterstaffs at the same time. Its contents are weightless. Arrows and crossbow bolts must be stowed in one of these suitable containers. The module’s additional ammunition containers also accept only their designated ammunition; using them is optional. All ammunition containers are worn on the body, cannot be stowed in other containers and cannot be overfilled. They therefore never tear. |
+| **Recover ammunition after combat** | On | Tracks the selected ammunition types during combat. After combat, the GM decides what to recover through a chat card visible only to GMs. |
+| **How much ammunition comes back** | Half | Calculates recovery per stack: Half rounds down (7 arrows → 3 returned); Roll determines the amount with a die roll (7 arrows → 1d7). The method selected at combat end applies to the entire card. |
+| **Ammunition to recover** | Arrows, crossbow bolts | Only these kinds of ammunition are counted and recovered. |
 
 ## Body slots
 
@@ -77,6 +80,7 @@ Item piles on the map and trading between characters.
 | **Default lock DC** | 15 DC | DC of the thieves' tools check for chests that have no DC of their own set in the pile window. |
 | **Trading between characters** | On | Adds a Trade button below the player list. Both sides put items and coins into a trade window; once both accept, everything is swapped. The GM trades for NPCs without a player. |
 | **Trade range (squares)** | 1 squares | How far apart the trading partners' tokens may be at most. 1 = adjacent. 0 = no limit. Does not apply when the GM trades on both sides. |
+| **Shop badge on merchant tokens** | On | Shows a coin badge in the top-right corner of visible merchant tokens. When the shop is closed, it is grey and translucent. It stays hidden on tokens with secret disposition. |
 
 ## Coins
 

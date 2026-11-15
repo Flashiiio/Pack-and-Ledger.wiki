@@ -18,6 +18,12 @@ The receiving player can pay or decline the invoice. When paying, the module che
 
 ![Coins and Invoices](images/coins-invoices.png)
 
+## Group fund savings goals
+
+For each purpose in the group fund, use **Edit purpose** to set a savings goal in gold pieces. A progress bar shows how much is already reserved. When the group reaches the goal, a chat message announces it.
+
+Leave the goal blank or enter 0 to remove it. Lowering an existing goal does not trigger a success announcement.
+
 ## Related settings
 
 Changed in the module settings (Game Settings → Configure Settings → Pack & Ledger).

@@ -1,6 +1,6 @@
 🇬🇧 [English version](Log)
 
-Das Modul speichert seine Protokolle im Welt-Kompendium **Pack & Ledger Logs**, das nur die Spielleitung öffnen kann. Dazu gehören Aktivitäten wie Aufheben und Verstauen, zerrissene Behälter, Handel, Entdeckungen, geöffnete Truhen und Mahlzeiten. Auch Charakteränderungen sowie Warnungen und Fehler des Moduls werden dort festgehalten.
+Das Modul speichert seine Protokolle im Welt-Kompendium **Pack & Ledger – Logs**, das nur die Spielleitung öffnen kann. Dazu gehören Aktivitäten wie Aufheben und Verstauen, zerrissene Behälter, Handel, Entdeckungen, geöffnete Truhen und Mahlzeiten. Auch Charakteränderungen sowie Warnungen und Fehler des Moduls werden dort festgehalten.
 
 Neue Protokolleinträge werden von der angemeldeten Spielleitung gespeichert. Für Aktivitäten und Charakteränderungen muss *Protokoll schreiben* aktiviert sein; die Münzüberwachung hat einen eigenen Schalter.
 
@@ -16,5 +16,5 @@ Zu ändern in den Moduleinstellungen (Spieleinstellungen → Einstellungen konfi
 
 | Einstellung | Standard | Beschreibung |
 | --- | --- | --- |
-| **Protokoll schreiben** | An | Speichert Aktivitäten, Charakteränderungen sowie Warnungen und Fehler im Kompendium „Pack & Ledger Logs“. Nur die Spielleitung kann es öffnen und die Einträge im Protokoll-Fenster lesen. Neue Einträge werden nur bei angemeldeter Spielleitung gespeichert. Technische Warnungen auf Spielerseite werden an sie weitergeleitet. |
+| **Protokoll schreiben** | An | Speichert Aktivitäten, Charakteränderungen sowie Warnungen und Fehler im Kompendium „Pack & Ledger – Logs“. Nur die Spielleitung kann es öffnen und die Einträge im Protokoll-Fenster lesen. Neue Einträge werden nur bei angemeldeter Spielleitung gespeichert. Technische Warnungen auf Spielerseite werden an sie weitergeleitet. |
 | **Aufbewahrungsdauer der Protokolle (Tage)** | 0 | Löscht ältere Einträge aus dem Aktivitäts- und Münz-Protokoll, sobald sich die Spielleitung anmeldet. Der Wert legt das Höchstalter in Tagen fest. 0 = alle Einträge behalten. |

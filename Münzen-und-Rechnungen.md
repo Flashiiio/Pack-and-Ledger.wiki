@@ -18,6 +18,12 @@ Der empfangende Spieler kann die Rechnung bezahlen oder ablehnen. Beim Bezahlen 
 
 ![Münzen und Rechnungen](images/coins-invoices.png)
 
+## Sparziele der Gruppenkasse
+
+Für jeden Zweck der Gruppenkasse kannst du unter **Zweck bearbeiten** ein Sparziel in Goldstücken eintragen. Ein Fortschrittsbalken zeigt, wie viel bereits reserviert ist. Sobald die Gruppe das Ziel erreicht, erscheint eine Chatnachricht.
+
+Ein leeres Zielfeld oder 0 entfernt das Sparziel. Senkst du ein bestehendes Ziel, wird dadurch keine Erfolgsmeldung ausgelöst.
+
 ## Zugehörige Einstellungen
 
 Zu ändern in den Moduleinstellungen (Spieleinstellungen → Einstellungen konfigurieren → Pack & Ledger).

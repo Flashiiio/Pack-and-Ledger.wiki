@@ -21,7 +21,7 @@ Der Token steht außerhalb der Reichweite, oder der Gegenstand passt nicht ins I
 Eigene Daten nicht verknüpfter Tokens werden nicht automatisch überwacht, nur Akteure aus der Akteur-Seitenleiste mit Spielerbesitz. Siehe [[Münzen und Rechnungen|Münzen-und-Rechnungen]].
 
 **Wo ist das Protokoll?**
-Im Welt-Kompendium *Pack & Ledger Logs* (nur für die Spielleitung), im Reiter des Moduls in der Seitenleiste und im Protokoll-Fenster. Neue Einträge schreibt die angemeldete Spielleitung. Siehe [[Protokoll|Protokoll]].
+Im Welt-Kompendium *Pack & Ledger – Logs* (nur für die Spielleitung), im Reiter des Moduls in der Seitenleiste und im Protokoll-Fenster. Neue Einträge schreibt die angemeldete Spielleitung. Siehe [[Protokoll|Protokoll]].
 
 ## Fehler melden
 

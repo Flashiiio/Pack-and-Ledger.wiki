@@ -21,7 +21,7 @@ The token is out of the pile reach, or the item does not fit into the inventory.
 The separate data of unlinked tokens is not monitored automatically; only actors from the Actors sidebar owned by a player are. See [[Coins and Invoices|Coins-and-Invoices]].
 
 **Where is the log?**
-In the world compendium *Pack & Ledger Logs* (GM only), in the module's sidebar tab and in the log window. New entries are written by the logged-in GM. See [[Log|Log]].
+In the world compendium *Pack & Ledger – Logs* (GM only), in the module's sidebar tab and in the log window. New entries are written by the logged-in GM. See [[Log|Log]].
 
 ## Reporting a bug
 
